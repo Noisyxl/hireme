@@ -1,7 +1,3 @@
-// FOLLOW: the X account a visitor has to follow (no @). Change it here and in lib/x.js (or set FOLLOW in Vercel).
-const FOLLOW='noisyb0y1';
-// POST: the X post that opens the site. Empty: any X post link works.
-const POST='';
 const FAC=[['ai','AI and code','#2F5BFF'],['money','Money and law','#0E8F5B'],['health','Health','#E8394A'],['sky','Sky and sea','#0A84C6'],['hands','Work with your hands','#E07A00'],['make','Create','#7A45F0'],['people','With people','#D6457A']];
 // id | field | badge colour | job | US pay a year | what the number is | growth 2025-35 | degree: 0 none, 1 two years, 2 four years, 3 six years or more, 4 depends on the state | how long from zero | tags: q quit, g graduate, n no degree, a AI, r remote, h can be learned in 24 hours | what you do | a normal day (;) | steps (;) with [text>link] | free course | book | live search words | words for job sites
 const RAW=`
